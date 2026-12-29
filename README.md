@@ -4,7 +4,7 @@ Painel executivo em **Power BI** para o PMO de uma diretoria de TI acompanhar o 
 
 ![Painel](Painel_BI.png)
 
-> Dados fictícios, criados para fins de estudo, simulando o PMO de uma área de TI. Data de corte: 30/11/2026.
+> Projeto de estudo feito a partir de um case prático, com dados fictícios, simulando o PMO de uma área de TI. Data de corte: 30/11/2026.
 
 ## O problema de negócio
 
@@ -17,7 +17,8 @@ Toda segunda-feira, o diretor de TI precisa saber:
 ## Principais conclusões
 
 - O portfólio consumiu **88,4%** das horas previstas com **82,3%** do prazo decorrido.
-- **SOC 24x7** e **Migração do ERP** já usaram mais de 90% das horas com cerca de 70% do prazo: são os maiores riscos de estouro.
+- **SOC 24x7** e **Migração do ERP** já usaram mais de 90% das horas com cerca de 70% do prazo: são os maiores riscos de estouro entre os projetos em andamento.
+- **Rede Wi-Fi das filiais** (114,1%) e **App de vendas mobile** (102,8%) já passaram das horas previstas.
 - **6 entregas** estão atrasadas, e **61,8%** das entregas concluídas saíram no prazo.
 
 ## Dados
@@ -43,7 +44,6 @@ Toda segunda-feira, o diretor de TI precisa saber:
 
 Modelo estrela com duas dimensões (Projetos, Equipe) e duas tabelas de fatos (Apontamentos, Entregas), todas as relações de um para muitos com filtro em direção única.
 
-![Modelo](modelo.png)
 
 ## Medidas DAX
 
@@ -75,7 +75,7 @@ Num ambiente real, `DATE(2026,11,30)` seria substituído por `TODAY()`.
 | `Projeto1_TI_apontamentos.zip` | 11 arquivos CSV de horas apontadas |
 | `fundo_painel_PMO_TI_1920x1080.png` | Imagem de fundo do layout |
 | `tema_PMO_TI.json` | Tema de cores do Power BI |
-| `Painel_BI.png` · `modelo.png` | Prints do painel e do modelo |
+| `Painel_BI.png` | Imagem do painel |
 
 ## Como abrir
 
@@ -85,4 +85,6 @@ Num ambiente real, `DATE(2026,11,30)` seria substituído por `TODAY()`.
 
 ## Autora
 
-**Marina Andrade**, PMO com foco em dados e Power BI.
+**Marina Andrade Silva**, analista de planejamento e projetos.
+
+[LinkedIn](https://www.linkedin.com/in/marinaaandrade/)
